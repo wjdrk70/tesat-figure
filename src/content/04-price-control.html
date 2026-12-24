@@ -1,0 +1,135 @@
+<section class="chapter" id="pricecontrol">
+  <div class="chapter-head">
+    <div class="num">04</div>
+    <div>
+      <small class="domain">미시경제</small>
+      <h2>가격상한제·가격하한제</h2>
+      <p>정부가 시장 균형가격 대신 법으로 가격의 최고·최저 수준을 정할 때</p>
+    </div>
+  </div>
+  <div class="visuals">
+    <figure>
+      <figcaption>01 · 그래프로 보는 부족과 잉여</figcaption>
+      <div class="charts">
+        <div class="mini">
+          <h4>가격상한제(최고가격제) · 균형가격 아래</h4>
+          <svg
+            id="ceiling"
+            class="chart"
+            viewBox="0 0 440 300"
+            role="img"
+            aria-label="가격상한제. 균형가격 50보다 낮은 35로 상한을 정하면 수요량 45, 공급량 15가 되어 30만큼 물량이 부족하다. 거래량은 15로 줄고 사중손실이 생긴다."
+          ></svg>
+        </div>
+        <div class="mini">
+          <h4>가격하한제(최저가격제) · 균형가격 위</h4>
+          <svg
+            id="floor"
+            class="chart"
+            viewBox="0 0 440 300"
+            role="img"
+            aria-label="가격하한제. 균형가격 50보다 높은 65로 하한을 정하면 수요량 15, 공급량 45가 되어 30만큼 물량이 남는다. 거래량은 15로 줄고 사중손실이 생긴다."
+          ></svg>
+        </div>
+      </div>
+      <div class="legendkey">
+        <span><i style="background: #efb181"></i>사중손실</span
+        ><span><i style="background: #7553a4"></i>통제 가격</span>
+      </div>
+      <p class="fig-note">
+        균형 E는 P=50, Q=30. 상한 35에서는 수요량 45 · 공급량 15로 30만큼 부족하고, 하한 65에서는
+        수요량 15 · 공급량 45로 30만큼 남는다. 두 경우 모두 실제 거래량은 수요량과 공급량 중 작은
+        값인 15로 줄어든다.
+      </p>
+    </figure>
+    <figure>
+      <figcaption>02 · 두 제도 비교</figcaption>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th>구분</th>
+              <th>가격상한제 (최고가격제)</th>
+              <th>가격하한제 (최저가격제)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>목적</td>
+              <td>소비자 보호 · 물가 안정</td>
+              <td>생산자(공급자) 보호</td>
+            </tr>
+            <tr>
+              <td>효력이 생기는 조건</td>
+              <td>균형가격보다 <strong>낮게</strong> 설정</td>
+              <td>균형가격보다 <strong>높게</strong> 설정</td>
+            </tr>
+            <tr>
+              <td>시장 결과</td>
+              <td>초과수요 · 물량 부족</td>
+              <td>초과공급 · 잉여</td>
+            </tr>
+            <tr>
+              <td>거래량</td>
+              <td>감소 (공급량만큼 거래)</td>
+              <td>감소 (수요량만큼 거래)</td>
+            </tr>
+            <tr>
+              <td>소비자잉여</td>
+              <td>증가·감소 모두 가능 · 싸게 산 사람은 이득, 못 산 사람은 손실</td>
+              <td>감소</td>
+            </tr>
+            <tr>
+              <td>생산자잉여</td>
+              <td>감소</td>
+              <td>증가·감소 모두 가능</td>
+            </tr>
+            <tr>
+              <td>총잉여</td>
+              <td>감소 · 사중손실 발생</td>
+              <td>감소 · 사중손실 발생</td>
+            </tr>
+            <tr>
+              <td>부작용</td>
+              <td>암시장, 줄서기·선착순 배급, 품질 저하</td>
+              <td>비자발적 실업, 재고 누적, 정부 수매 부담</td>
+            </tr>
+            <tr>
+              <td>사례</td>
+              <td>임대료 상한, 분양가 상한제, 법정 최고금리</td>
+              <td>최저임금제, 농산물 가격지지제</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </figure>
+    <figure>
+      <figcaption>03 · 사례의 인과관계</figcaption>
+      <div class="flow">
+        <div class="node blue"><b>임대료 상한</b><small>균형 임대료보다 낮게</small></div>
+        <span class="arrow">→</span>
+        <div class="node orange"><b>수요량 ↑ 공급량 ↓</b><small>임대 주택 공급 감소</small></div>
+        <span class="arrow">→</span>
+        <div class="node orange"><b>주택 부족</b><small>암시장 · 웃돈 · 관리 소홀</small></div>
+      </div>
+      <br />
+      <div class="flow">
+        <div class="node blue"><b>최저임금 인상</b><small>균형 임금보다 높게</small></div>
+        <span class="arrow">→</span>
+        <div class="node orange">
+          <b>노동 공급량 ↑ 노동 수요량 ↓</b><small>노동 공급자 = 가계, 수요자 = 기업</small>
+        </div>
+        <span class="arrow">→</span>
+        <div class="node orange"><b>노동의 초과공급</b><small>비자발적 실업</small></div>
+      </div>
+      <p class="fig-note">
+        수요와 공급이 탄력적일수록, 그리고 시간이 지나 조정할 여유가 생길수록 부족·잉여의 폭이
+        커진다.
+      </p>
+    </figure>
+    <div class="tip">
+      <b>주의</b>상한이 균형가격보다 높거나 하한이 균형가격보다 낮으면 규제가 구속력을 갖지 않아
+      시장은 그대로 균형 E에서 거래된다. '상한제 = 가격을 위에서 누른다 = 균형 아래'로 기억한다.
+    </div>
+  </div>
+</section>

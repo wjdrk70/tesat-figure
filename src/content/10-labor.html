@@ -1,0 +1,180 @@
+<section class="chapter" id="labor">
+  <div class="chapter-head">
+    <div class="num">10</div>
+    <div>
+      <small class="domain">거시경제</small>
+      <h2>고용지표와 필립스곡선</h2>
+      <p>구직 상태로 분모를 정하고, 실업률과 물가상승률을 연결한다.</p>
+    </div>
+  </div>
+  <div class="visuals">
+    <figure>
+      <figcaption>15세 이상 인구 1,000만 명의 고용 상태</figcaption>
+      <div class="tiles" style="--n: 3">
+        <div class="node blue">
+          <b>취업자 600만</b
+          ><small
+            >수입을 위해 주 1시간 이상 일한 사람, 기준을 충족한 무급가족종사자·일시휴직자</small
+          >
+        </div>
+        <div class="node green">
+          <b>실업자 50만</b><small>일이 없고 최근 4주간 적극적으로 구직했으며 취업 가능</small>
+        </div>
+        <div class="node orange">
+          <b>비경제활동인구 350만</b
+          ><small>취업자·실업자 이외의 사람. 구직을 포기하면 여기로 이동한다.</small>
+        </div>
+      </div>
+      <div class="eq">경제활동인구 = 취업자 + 실업자 = 650만 명</div>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th>지표</th>
+              <th>분자 ÷ 분모 × 100</th>
+              <th>계산 결과</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>실업률</td>
+              <td>50 ÷ 650 × 100</td>
+              <td>7.69%</td>
+            </tr>
+            <tr>
+              <td>고용률</td>
+              <td>600 ÷ 1,000 × 100</td>
+              <td>60%</td>
+            </tr>
+            <tr>
+              <td>경제활동참가율</td>
+              <td>650 ÷ 1,000 × 100</td>
+              <td>65%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        비율을 소수로 넣으면 고용률 = 경제활동참가율 × (1 − 실업률)이다. 학생·주부도 실제 취업·구직
+        상태로 분류한다.
+      </p>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th>상황</th>
+              <th>실업률</th>
+              <th>고용률</th>
+              <th>경제활동참가율</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>실업자가 취업</td>
+              <td>↓</td>
+              <td>↑</td>
+              <td>일정</td>
+            </tr>
+            <tr>
+              <td>취업자가 실업</td>
+              <td>↑</td>
+              <td>↓</td>
+              <td>일정</td>
+            </tr>
+            <tr>
+              <td>실업자가 구직 포기</td>
+              <td>↓</td>
+              <td>일정</td>
+              <td>↓</td>
+            </tr>
+            <tr>
+              <td>비경제활동인구가 구직 시작</td>
+              <td>↑</td>
+              <td>일정</td>
+              <td>↑</td>
+            </tr>
+            <tr>
+              <td>취업자가 은퇴</td>
+              <td>↑ 가능</td>
+              <td>↓</td>
+              <td>↓</td>
+            </tr>
+            <tr>
+              <td>비경제활동인구가 바로 취업</td>
+              <td>↓ 가능</td>
+              <td>↑</td>
+              <td>↑</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </figure>
+    <figure>
+      <figcaption>실업의 원인과 자연실업률</figcaption>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th>종류</th>
+              <th>발생 원인</th>
+              <th>대표 사례</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>마찰적 실업</td>
+              <td>직장을 탐색하는 데 시간이 걸림</td>
+              <td>퇴직 후 새 직장을 구하는 기간</td>
+            </tr>
+            <tr>
+              <td>구조적 실업</td>
+              <td>산업구조 변화 및 기술 불일치</td>
+              <td>자동화로 기존 일자리 감소</td>
+            </tr>
+            <tr>
+              <td>경기적 실업</td>
+              <td>경기침체에 따른 총수요 감소</td>
+              <td>불황으로 인한 해고</td>
+            </tr>
+            <tr>
+              <td>계절적 실업</td>
+              <td>계절에 따른 노동수요 변화</td>
+              <td>관광업 비수기</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        완전고용에서는 경기적 실업이 사라져도 마찰적·구조적 실업이 남는다. 구인 정보와 직업훈련은
+        자연실업률을 낮추는 데 도움이 된다.
+      </p>
+    </figure>
+    <figure>
+      <figcaption>필립스곡선</figcaption>
+      <div class="charts">
+        <div class="mini">
+          <h4>고용과 물가의 단기 상충</h4>
+          <svg
+            viewBox="0 0 320 195"
+            role="img"
+            aria-label="고용과 물가의 단기 상충. 단기에는 총수요 확대로 실업률이 하락하면 물가상승률이 높아질 수 있다. 장기 곡선은 자연실업률에서 수직이다. 기대인플레이션 상승이나 부정적 공급충격은 단기 곡선을 위로 이동시킨다."
+            class="studyplot"
+          >
+            <path d="M38 32V155H300" fill="none" stroke="#596b80" />
+            <path d="M57 47 Q98 117 245 142" fill="none" stroke="#245f9c" stroke-width="3" />
+            <path d="M158 32V155" fill="none" stroke="#277858" stroke-width="3" />
+            <text x="172" y="69">장기</text>
+            <text x="215" y="129">단기</text>
+            <text x="8" y="19">물가상승률</text>
+            <text x="298" y="184" text-anchor="end">실업률</text>
+          </svg>
+          <p>
+            단기에는 총수요 확대로 실업률이 하락하면 물가상승률이 높아질 수 있다. 장기 곡선은
+            자연실업률에서 수직이다. 기대인플레이션 상승이나 부정적 공급충격은 단기 곡선을 위로
+            이동시킨다.
+          </p>
+        </div>
+      </div>
+    </figure>
+  </div>
+</section>

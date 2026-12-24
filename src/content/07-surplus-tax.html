@@ -1,0 +1,229 @@
+<section class="chapter" id="c3">
+  <div class="chapter-head">
+    <div class="num">07</div>
+    <div>
+      <small class="domain">미시경제</small>
+      <h2>잉여·조세와 소득 분배</h2>
+      <p>거래가 만들어 내는 가치와 사라지는 거래</p>
+    </div>
+  </div>
+  <div class="visuals">
+    <figure>
+      <figcaption>01 · 소비자잉여와 생산자잉여</figcaption>
+      <div class="mini">
+        <h4>경쟁 균형과 잉여</h4>
+        <svg
+          id="surplus"
+          class="chart"
+          viewBox="0 0 440 300"
+          role="img"
+          aria-label="경쟁 균형과 잉여"
+        ></svg>
+      </div>
+      <div class="legendkey">
+        <span><i style="background: #90bbef"></i>소비자잉여</span
+        ><span><i style="background: #a6d6b7"></i>생산자잉여</span>
+      </div>
+      <div class="tiles" style="--n: 2">
+        <div class="node blue"><b>소비자잉여</b><small>지불용의 − 실제 지불가격</small></div>
+        <div class="node green"><b>생산자잉여</b><small>실제 수취가격 − 최소 공급가격</small></div>
+      </div>
+      <div class="eq">총잉여 = 소비자잉여 + 생산자잉여</div>
+      <p>
+        최대 10,000원까지 낼 생각이던 소비자가 7,000원에 구매하면 소비자잉여 3,000원. 여러 개를
+        거래하면 각 단위의 차액을 더한다. 그래프에서 가격선 위, 수요곡선 아래 면적이 소비자잉여이고
+        가격선 아래, 공급곡선 위 면적이 생산자잉여다.
+      </p>
+      <p class="fig-note"></p>
+    </figure>
+    <figure>
+      <figcaption>02 · 직접세와 간접세</figcaption>
+      <p>
+        납세의무자는 법에 따라 세금을 낼 의무가 있는 사람이나 기업이고, 담세자는 그 세금을
+        경제적으로 부담하는 주체다. 두 주체가 일치하도록 설계된 세금이 직접세이고, 거래 과정에서
+        가격을 통해 부담을 다른 사람에게 넘기도록 설계된 세금이 간접세다.
+      </p>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th>구분</th>
+              <th>직접세</th>
+              <th>간접세</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">대표 사례</th>
+              <td>소득세·법인세</td>
+              <td>부가가치세</td>
+            </tr>
+            <tr>
+              <th scope="row">누가 내고 누가 부담할까?</th>
+              <td>
+                근로소득세는 근로자 본인의 소득에 붙는다. 회사가 월급에서 세금을 떼어 납부해도
+                납세의무자와 담세자는 근로자다.
+              </td>
+              <td>
+                빵집에서 과세되는 빵을 사면 손님은 부가가치세가 포함된 가격을 내고, 사업자는
+                부가가치세를 신고·납부한다.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">소득 분배</th>
+              <td>
+                소득세에 누진세율을 적용하면 고소득자가 소득 중 더 큰 비율을 세금으로 내므로 소득
+                격차가 줄어든다.
+              </td>
+              <td>
+                소득이 다른 두 사람이 같은 빵을 하나씩 사면 가격에 포함된 세액은 같다. 이 세액이
+                소득에서 차지하는 비율은 저소득자에게 더 크다.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">조세 저항</th>
+              <td>소득에서 빠져나간 세액이 눈에 보여 세 부담을 체감하기 쉽다.</td>
+              <td>상품값에 세금이 포함돼 있어 세 부담을 덜 체감하는 경향이 있다.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        그렇다면 부가가치세가 오를 때 빵값도 인상분만큼 오를까? 손님이 구매를 쉽게 줄일 수 있다면
+        빵집은 가격을 조금만 올리고 나머지를 부담할 수 있다. 다음 그래프에서 수요와 공급의 탄력성을
+        바꾸며 양쪽의 부담을 비교해 보자.
+      </p>
+      <p class="fig-note">
+        시험 해설 ·
+        <a href="https://www.hankyung.com/article/2024070897641">한경 TESAT 「직접세」</a> ·
+        <a href="https://www.mk.co.kr/news/society/8372689">매경TEST 「직접세와 간접세의 차이」</a>
+      </p>
+    </figure>
+    <figure>
+      <figcaption>03 · 세금 쐐기와 사중손실 (보충)</figcaption>
+      <div class="controls">
+        <div class="control">
+          <label for="tax">단위당 세금<output id="taxval">16</output></label
+          ><input type="range" id="tax" min="0" max="28" value="16" step="1" />
+        </div>
+        <div class="control">
+          <label for="db">수요 기울기 크기<output id="dbval">1.2</output></label
+          ><input type="range" id="db" min="0.4" max="1.6" value="1.2" step="0.1" />
+        </div>
+        <div class="control">
+          <label for="sb">공급 기울기 크기<output id="sbval">0.6</output></label
+          ><input type="range" id="sb" min="0.4" max="1.6" value="0.6" step="0.1" />
+        </div>
+      </div>
+      <div class="mini">
+        <h4>세금과 상대적 탄력성 조절</h4>
+        <svg
+          id="taxplot"
+          class="chart"
+          viewBox="0 0 440 300"
+          role="img"
+          aria-label="세금과 상대적 탄력성 조절"
+        ></svg>
+      </div>
+      <div class="result" id="taxres"></div>
+      <div id="taxbar" class="stack"></div>
+      <p id="taxex" class="explain"></p>
+      <div class="legendkey">
+        <span><i style="background: #c7b5e7"></i>정부 세수</span
+        ><span><i style="background: #efb181"></i>사중손실</span>
+      </div>
+      <div class="flow">
+        <div class="node purple"><b>세금 부과</b><small>구매가격 − 수취가격</small></div>
+        <span class="arrow">→</span>
+        <div class="node orange"><b>거래량 감소</b><small>거래 일부 사라짐</small></div>
+        <span class="arrow">→</span>
+        <div class="node orange"><b>사중손실</b><small>실현되지 못한 상호 이익</small></div>
+      </div>
+      <p class="fig-note">
+        선형 경쟁시장 모형. 초기 P=50, Q=40. 세금 법적 납부자와 실제 부담자는 다를 수 있다.
+      </p>
+    </figure>
+    <figure>
+      <figcaption>04 · 비탄력적인 쪽이 세금을 더 부담</figcaption>
+      <div class="charts">
+        <div class="mini">
+          <h4>수요가 상대적으로 비탄력적</h4>
+          <div class="stack">
+            <span class="buyer" style="width: 80%">소비자 800원</span
+            ><span class="seller" style="width: 20%">200원</span>
+          </div>
+          <p class="note">구매량을 줄이기 어려워 가격 인상을 감수한다.</p>
+        </div>
+        <div class="mini">
+          <h4>공급이 상대적으로 비탄력적</h4>
+          <div class="stack">
+            <span class="buyer" style="width: 20%">200원</span
+            ><span class="seller" style="width: 80%">생산자 800원</span>
+          </div>
+          <p class="note">생산을 조절하기 어려워 낮은 수취가격을 감수한다.</p>
+        </div>
+      </div>
+      <p class="fig-note">
+        단위당 1,000원의 가상 예시. 다른 조건이 같다면 탄력적일수록 거래량 감소·사중손실이 커지는
+        경향이 있다.
+      </p>
+    </figure>
+    <figure>
+      <figcaption>세율과 소득 분배</figcaption>
+      <div class="charts">
+        <div class="mini">
+          <h4>래퍼곡선</h4>
+          <svg
+            viewBox="0 0 320 195"
+            role="img"
+            aria-label="래퍼곡선. 세율을 올릴 때 세수는 정점까지 증가한다. 정점을 지난 구간에서는 감세로 세수가 늘 수 있다. 정점의 위치는 예시다."
+            class="studyplot"
+          >
+            <path d="M38 32V155H300" fill="none" stroke="#596b80" />
+            <path d="M38 155 Q153 -62 282 155" fill="none" stroke="#245f9c" stroke-width="3" />
+            <text x="49" y="94">세수 증가</text>
+            <text x="215" y="88">세수 감소</text>
+            <text x="8" y="19">조세수입</text>
+            <text x="298" y="184" text-anchor="end">세율</text>
+          </svg>
+          <p>
+            세율을 올릴 때 세수는 정점까지 증가한다. 정점을 지난 구간에서는 감세로 세수가 늘 수
+            있다. 정점의 위치는 예시다.
+          </p>
+        </div>
+        <div class="mini">
+          <h4>로렌츠곡선과 지니계수</h4>
+          <svg
+            viewBox="0 0 320 195"
+            role="img"
+            aria-label="로렌츠곡선과 지니계수. A는 평등선과 곡선 사이, B는 곡선 아래 면적이다. 지니계수 = A ÷ (A+B). 0은 완전평등이고 1에 가까울수록 불평등하다."
+            class="studyplot"
+          >
+            <path d="M38 32V155H300" fill="none" stroke="#596b80" />
+            <path
+              d="M38 155L278 33Q208 141 38 155Z"
+              fill="#e2effb"
+              stroke="#245f9c"
+              stroke-width="3"
+            />
+            <path d="M38 155L278 33" fill="none" stroke="#277858" stroke-width="3" />
+            <text x="79" y="91">완전평등선</text>
+            <text x="154" y="115">A</text>
+            <text x="213" y="137">B</text>
+            <text x="240" y="102">로렌츠곡선</text>
+            <text x="8" y="19">누적 소득 비율</text>
+            <text x="298" y="184" text-anchor="end">저소득층부터 누적한 인구 비율</text>
+          </svg>
+          <p>
+            A는 평등선과 곡선 사이, B는 곡선 아래 면적이다. 지니계수 = A ÷ (A+B). 0은 완전평등이고
+            1에 가까울수록 불평등하다.
+          </p>
+        </div>
+      </div>
+    </figure>
+    <div class="tip">
+      <b>주의</b>세수 자체가 사중손실은 아니다. 조세 후 총잉여에는 소비자잉여 + 생산자잉여 + 정부
+      세수를 포함한다.
+    </div>
+  </div>
+</section>

@@ -1,0 +1,262 @@
+<section class="chapter" id="c1">
+  <div class="chapter-head">
+    <div class="num">03</div>
+    <div>
+      <small class="domain">미시경제</small>
+      <h2>수요와 공급</h2>
+      <p>자기 상품 가격 변화와 곡선 자체 이동을 구분</p>
+    </div>
+  </div>
+  <div class="visuals">
+    <figure>
+      <figcaption>01 · 수요량·공급량과 수요·공급</figcaption>
+      <div class="tiles" style="--n: 2">
+        <div class="node blue"><b>자기 상품 가격 변화</b><small>같은 곡선 위 이동</small></div>
+        <div class="node orange">
+          <b>소득·선호·생산비·다른 상품 가격</b><small>곡선 자체 이동</small>
+        </div>
+      </div>
+      <div class="charts">
+        <div class="mini">
+          <h4>가격 상승 → 수요량 감소</h4>
+          <svg
+            id="alongD"
+            class="chart"
+            viewBox="0 0 440 300"
+            role="img"
+            aria-label="가격 상승 → 수요량 감소"
+          ></svg>
+        </div>
+        <div class="mini">
+          <h4>정상재 소득 증가 → 수요 증가</h4>
+          <svg
+            id="shiftD"
+            class="chart"
+            viewBox="0 0 440 300"
+            role="img"
+            aria-label="정상재 소득 증가 → 수요 증가"
+          ></svg>
+        </div>
+        <div class="mini">
+          <h4>가격 상승 → 공급량 증가</h4>
+          <svg
+            id="alongS"
+            class="chart"
+            viewBox="0 0 440 300"
+            role="img"
+            aria-label="가격 상승 → 공급량 증가"
+          ></svg>
+        </div>
+        <div class="mini">
+          <h4>생산비 상승 → 공급 감소</h4>
+          <svg
+            id="shiftS"
+            class="chart"
+            viewBox="0 0 440 300"
+            role="img"
+            aria-label="생산비 상승 → 공급 감소"
+          ></svg>
+        </div>
+      </div>
+      <p class="fig-note">파랑 D=수요, 주황 S=공급. 점선은 변화 전 곡선.</p>
+    </figure>
+    <figure>
+      <figcaption>02 · 곡선 이동 원인</figcaption>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th>원인</th>
+              <th>대상</th>
+              <th>변화</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>자기 상품 가격 ↑</td>
+              <td>곡선 고정</td>
+              <td>수요량 ↓ / 공급량 ↑</td>
+            </tr>
+            <tr>
+              <td>정상재 소비자 소득 ↑</td>
+              <td>D</td>
+              <td>오른쪽</td>
+            </tr>
+            <tr>
+              <td>열등재 소비자 소득 ↑</td>
+              <td>D</td>
+              <td>왼쪽</td>
+            </tr>
+            <tr>
+              <td>대체재 가격 ↑</td>
+              <td>D</td>
+              <td>오른쪽</td>
+            </tr>
+            <tr>
+              <td>보완재 가격 ↑</td>
+              <td>D</td>
+              <td>왼쪽</td>
+            </tr>
+            <tr>
+              <td>선호도 ↑</td>
+              <td>D</td>
+              <td>오른쪽</td>
+            </tr>
+            <tr>
+              <td>생산비 ↑</td>
+              <td>S</td>
+              <td>왼쪽</td>
+            </tr>
+            <tr>
+              <td>생산비 ↓ / 생산 보조금</td>
+              <td>S</td>
+              <td>오른쪽</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fig-note"></p>
+    </figure>
+    <figure>
+      <figcaption>03 · 한 곡선 이동과 균형</figcaption>
+      <div class="charts">
+        <div class="mini">
+          <h4>D↑ · P↑ Q↑</h4>
+          <svg
+            id="dUp"
+            class="chart"
+            viewBox="0 0 440 300"
+            role="img"
+            aria-label="D↑ · P↑ Q↑"
+          ></svg>
+        </div>
+        <div class="mini">
+          <h4>D↓ · P↓ Q↓</h4>
+          <svg
+            id="dDown"
+            class="chart"
+            viewBox="0 0 440 300"
+            role="img"
+            aria-label="D↓ · P↓ Q↓"
+          ></svg>
+        </div>
+        <div class="mini">
+          <h4>S↑ · P↓ Q↑</h4>
+          <svg
+            id="sUp"
+            class="chart"
+            viewBox="0 0 440 300"
+            role="img"
+            aria-label="S↑ · P↓ Q↑"
+          ></svg>
+        </div>
+        <div class="mini">
+          <h4>S↓ · P↑ Q↓</h4>
+          <svg
+            id="sDown"
+            class="chart"
+            viewBox="0 0 440 300"
+            role="img"
+            aria-label="S↓ · P↑ Q↓"
+          ></svg>
+        </div>
+      </div>
+      <p class="fig-note">E₀ 기존 균형, E₁ 새로운 균형. P=가격, Q=수량.</p>
+    </figure>
+    <figure>
+      <figcaption>04 · 동시 이동 그래프</figcaption>
+      <div class="controls">
+        <div class="control">
+          <label for="ds">수요 이동<output id="dsval">18</output></label
+          ><input type="range" id="ds" min="-30" max="30" value="18" step="1" />
+        </div>
+        <div class="control">
+          <label for="ss">공급 이동<output id="ssval">12</output></label
+          ><input type="range" id="ss" min="-30" max="30" value="12" step="1" />
+        </div>
+      </div>
+      <div class="buttons">
+        <button data-d="18" data-s="12">D↑ S↑</button
+        ><button data-d="-18" data-s="-12">D↓ S↓</button
+        ><button data-d="18" data-s="-12">D↑ S↓</button
+        ><button data-d="-18" data-s="12">D↓ S↑</button
+        ><button data-d="0" data-s="0">초기화</button>
+      </div>
+      <div class="mini">
+        <h4>직접 곡선을 움직여 균형 비교</h4>
+        <svg
+          id="equil"
+          class="chart"
+          viewBox="0 0 440 300"
+          role="img"
+          aria-label="직접 곡선을 움직여 균형 비교"
+        ></svg>
+      </div>
+      <div class="result" id="eqres"></div>
+      <p id="eqex" class="explain"></p>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th>동시 변화</th>
+              <th>균형가격</th>
+              <th>균형거래량</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>D↑ S↑</td>
+              <td>불분명</td>
+              <td>↑</td>
+            </tr>
+            <tr>
+              <td>D↓ S↓</td>
+              <td>불분명</td>
+              <td>↓</td>
+            </tr>
+            <tr>
+              <td>D↑ S↓</td>
+              <td>↑</td>
+              <td>불분명</td>
+            </tr>
+            <tr>
+              <td>D↓ S↑</td>
+              <td>↓</td>
+              <td>불분명</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fig-note">
+        불분명은 이동 폭에 따라 상승·하락·불변이 모두 가능하다는 뜻. 선형 가상 모형.
+      </p>
+    </figure>
+    <figure>
+      <figcaption>05 · 사례의 인과관계</figcaption>
+      <div class="flow">
+        <div class="node orange"><b>커피 생산비 상승</b><small>생산 조건 변화</small></div>
+        <span class="arrow">→</span>
+        <div class="node orange"><b>공급 감소</b><small>S 왼쪽</small></div>
+        <span class="arrow">→</span>
+        <div class="node blue"><b>P↑ Q↓</b><small>균형 변화</small></div>
+      </div>
+      <br />
+      <div class="flow">
+        <div class="node purple"><b>삼겹살 가격 상승</b><small>닭고기의 대체재</small></div>
+        <span class="arrow">→</span>
+        <div class="node blue"><b>닭고기 수요 증가</b><small>D 오른쪽</small></div>
+        <span class="arrow">＋</span>
+        <div class="node orange">
+          <b>닭 사료비도 상승</b><small>닭고기 공급 감소 · S 왼쪽</small>
+        </div>
+        <span class="arrow">→</span>
+        <div class="node green"><b>닭고기 P↑</b><small>Q 불분명</small></div>
+      </div>
+      <p class="fig-note"></p>
+    </figure>
+    <div class="tip">
+      <b>주의</b>분석할 상품의 시장부터 확인한다. 대체재 가격 변화는 해당 상품 수요를 이동시키는
+      원인이다.
+    </div>
+  </div>
+</section>
